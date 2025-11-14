@@ -1,0 +1,2 @@
+# Text-Preprocessing-System-Information-Retrieval-Project
+این مخزن شامل پیاده‌سازی یک سیستم پیش‌پردازش متن برای درس بازیابی اطلاعات است. برنامه روی سه متن از پیش تعریف‌شده عملیات زیر را انجام می‌دهد: Tokenization Normalization  Stemming (ساده)  Stopword Removal  سپس خروجی هر متن در فایل outputs.json ذخیره شده ودر صورت وجود، با خروجی طلایی موجود در gold.json مقایسه می‌شود تا Precision و Recall محاسبه گردد.
